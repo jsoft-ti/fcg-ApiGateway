@@ -1,0 +1,26 @@
+## .NET
+*.user
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+*.VisualState.xml
+*.suo
+.vs/
+.vscode/
+.idea/
+## OS
+.DS_Store
+Thumbs.db
+## Secrets
+*.env
+appsettings.*.json
+!appsettings.json
